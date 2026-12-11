@@ -108,4 +108,4 @@ Antecipar o processo de licenças, iniciando-o em paralelo com o projeto executi
 
 **Marina Andrade Silva**, analista de projetos e planejamento, engenheira de produção com MBA em Gestão de Projetos.
 
-[[LinkedIn](COLE-AQUI-O-LINK-DO-SEU-LINKEDIN](https://www.linkedin.com/in/marinaaandrade/))
+[LinkedIn](Marina Andrade | LinkedIn)
